@@ -52,6 +52,17 @@ analyses.
 devtools::install_github("voloudakislab/gromtools")
 ```
 
+## Citation
+
+If you use `gromtools`, please cite:
+
+Anyfantakis M, Venkatesh S, Bennett JJR, Liu C, Hoffman GE, Roussos P,
+Voloudakis G. GROMTools: scalable individual-level GReX imputation for
+mega-biobank-scale cohorts. *Bioinformatics*. 2026;42(10):btag719.
+[doi:10.1093/bioinformatics/btag719](https://doi.org/10.1093/bioinformatics/btag719)
+
+For a BibTeX entry, run `citation("gromtools")` in R.
+
 ## Technical notes
 
 The package requires R, Rcpp, a working C++17 toolchain, GNU `make`, and

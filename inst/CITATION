@@ -1,0 +1,20 @@
+bibentry(
+  bibtype = "Article",
+  header  = "To cite gromtools in publications, please use:",
+  title   = "GROMTools: scalable individual-level GReX imputation for mega-biobank-scale cohorts",
+  author  = c(
+    person("Marios", "Anyfantakis"),
+    person("Sanan", "Venkatesh"),
+    person(c("Jamie", "J", "R"), "Bennett"),
+    person("Chenyu", "Liu"),
+    person(c("Gabriel", "E"), "Hoffman"),
+    person("Panos", "Roussos"),
+    person("Georgios", "Voloudakis")
+  ),
+  journal = "Bioinformatics",
+  year    = "2026",
+  volume  = "42",
+  number  = "10",
+  pages   = "btag719",
+  doi     = "10.1093/bioinformatics/btag719"
+)
