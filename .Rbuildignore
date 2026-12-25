@@ -1,6 +1,5 @@
 ^docs$
 ^\.agents$
-^\.codex$
 ^github_token\.txt$
 ^private$
 ^temp_lib_R$

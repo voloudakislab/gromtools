@@ -9,8 +9,8 @@
 !_pkgdown.yml
 !.Rbuildignore
 
-# Local agent notes
-CODEX_SUMMARY.md
+# Local notes
+*_SUMMARY.md
 
 # Keep generated Rcpp bindings in Git
 !R/RcppExports.R
@@ -34,7 +34,7 @@ CODEX_SUMMARY.md
 
 !docs/
 !docs/**
-docs/CODEX_SUMMARY.html
+docs/*_SUMMARY.html
 
 !R/
 !R/**
